@@ -23,7 +23,7 @@ Answer questions about how you think, and get a profile to paste into Claude or 
 
 <br>
 
-> [!WARNING]
+> [!NOTE]
 > **The interview stops at question 20.** It never reaches your profile, whatever you answer. [There is a workaround](#03-known-problem)
 
 <br>
@@ -100,6 +100,10 @@ game.states.calibration.finishCalibration(game)
 
 <br>
 
+**Playing again?** It can stop right after the first eight questions. The same line works there.
+
+<br>
+
 **[Report a problem](https://github.com/JosephOIbrahim/translators-game/issues)**
 
 <img src="assets/readme/section-4.svg" alt="Section 4 of 4" width="100%" height="80">
@@ -117,4 +121,4 @@ game.states.calibration.finishCalibration(game)
 
 ### License
 
-MIT.
+**MIT.** There is no license file in the repo yet.
