@@ -78,6 +78,8 @@ flowchart TD
 
 **You can take it as** Markdown, JSON or USD, the scene format used in film.
 
+If you answered the deep questions too, download the Markdown file. The copy button leaves those answers out.
+
 **Your answers stay in your browser.** The game has no server of its own.
 
 <img src="assets/readme/section-3.svg" alt="Section 3 of 4" width="100%" height="80">
